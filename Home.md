@@ -1,6 +1,6 @@
 ###Welcome to the SimpleMap wiki!
 
-This is sample fully workable project on C# for Visual Studio 2012 or above.
+This is fully workable sample project on C# for Visual Studio 2012 or above.
 
 The problem, project solve:
    1. Fast image(gif,png,jpg) draw to screen trhough GDI+ written pure on C# without any direct mapping to WinApi.
