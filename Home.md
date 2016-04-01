@@ -10,9 +10,7 @@ The problem, project solve:
    1. Fast image(gif,png,jpg) draw to screen trhough GDI+ written pure on C# without any direct mapping to WinApi.
    2. Double buffering technology, all image changes draw into memory buffer and then changes apply to the screen.
    3. Download map images from google.
-   4. Support google map coordinate system through sub classes and operators.
-      a. Translate google coordinates to longitude and latitude. 
-      b. Translate longitude and latitude to google coordinates.
+   4. Support google map coordinate system through sub classes and operators. Translate google coordinates to longitude and latitude. Translate longitude and latitude to google coordinates.
    5. Cache google map files on disk.
    6. Download google image file cache to local storage.
    7. Save google map as one image.
